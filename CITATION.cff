@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the repository."
+type: software
+title: "Edge–Cloud Vehicle Control under V2X Uncertainty"
+authors:
+  - family-names: Dos Santos
+    given-names: Arnon Bruno Ventrilho
+repository-code: "https://github.com/arnonbruno/vtc2026"
